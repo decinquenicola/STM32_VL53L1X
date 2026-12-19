@@ -144,3 +144,8 @@ In caso di lettura valida, l'elemento del buffer contiene la distanza in millime
 - Costantino Di Pietrantonio
 - Letizia Lucrezia Mulieri
 - Lorenzo Rossetti
+
+## License
+
+The library code (`LiDAR.c`, `LiDAR.h`, `vl53l1_platform.*`) is released under the MIT License, see `LICENSE`.
+`VL53L1X_api.c` and `VL53L1X_api.h` are part of the STMicroelectronics VL53L1X Ultra Lite Driver and are used under the BSD 3-Clause License, as stated in their headers.
